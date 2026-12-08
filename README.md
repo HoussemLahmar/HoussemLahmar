@@ -111,6 +111,23 @@ struct Houssem {
 
 ---
 
+## 🔬 Doctoral Research
+
+> **Energy-Efficient FPGA Accelerators for Quantized Transformers in Edge Medical Devices**
+> LARA – Laboratoire de Recherche en Automatique · ENIT, University of Tunis El Manar · 2026 – Present
+
+Wearable medical devices (near-infrared sensors, ECG, PPG) continuously produce multichannel signals whose reliable interpretation calls for increasingly expressive AI models. Transformers handle these signals well, but their memory, compute and energy costs push inference to the cloud, at the expense of latency, privacy and network dependency. My doctoral work takes a **model–hardware co-design** approach to run quantized Transformers directly on low-power FPGAs (Artix-7, Zynq).
+
+- **Hardware-aware quantization**: mixed INT8/INT4, with integer softmax, GELU and LayerNorm
+- **Streaming attention architecture** on FPGA: tiled, linear or sparse attention, attention-head pruning
+- **Analytical performance model** (latency, energy, LUT/DSP/BRAM) to drive design-space exploration
+- **Open, bit-exact verifiable flow**: PyTorch → Brevitas/ONNX → HLS → bitstream
+- **Target applications**: non-invasive glucose estimation from near-infrared signals, and ECG arrhythmia classification
+
+*Ongoing research: the goals above come from my thesis proposal and are not yet results.*
+
+---
+
 ## 🛠️ Tech Stack
 
 ### Languages
@@ -290,6 +307,23 @@ struct Houssem {
 | **Doctorat en Génie Électrique** – Systèmes embarqués et intelligence artificielle (LARA – Laboratoire de Recherche en Automatique) | **ENIT**, Université de Tunis El Manar | 2026 – Présent |
 | Classes préparatoires MP (Mathématiques-Physique) | **IPEIN** : Nabeul | 2020 – 2022 |
 | Baccalauréat Mathématiques | Lycée Nahj El Menzah, Béni Khalled | 2020 |
+
+---
+
+## 🔬 Recherche doctorale
+
+> **Accélérateurs FPGA économes en énergie pour Transformers quantifiés dans les dispositifs médicaux embarqués**
+> LARA – Laboratoire de Recherche en Automatique · ENIT, Université de Tunis El Manar · 2026 – Présent
+
+Les dispositifs médicaux portables (capteurs proche infrarouge, ECG, PPG) produisent en continu des signaux multicanaux dont l'interprétation fiable exige des modèles d'IA de plus en plus expressifs. Les Transformers les traitent bien, mais leur coût en mémoire, en calcul et en énergie renvoie l'inférence vers le cloud, au prix de la latence, de la confidentialité et de la dépendance au réseau. Mes travaux de thèse adoptent une approche de **co-conception modèle–matériel** pour exécuter des Transformers quantifiés directement sur des FPGA basse consommation (Artix-7, Zynq).
+
+- **Quantification consciente du matériel** : précision mixte INT8/INT4, avec softmax, GELU et LayerNorm entiers
+- **Architecture d'attention en flux** sur FPGA : attention par tuiles, linéaire ou creuse, élagage des têtes d'attention
+- **Modèle analytique de performances** (latence, énergie, LUT/DSP/BRAM) pour guider l'exploration de l'espace de conception
+- **Flot ouvert et vérifiable bit à bit** : PyTorch → Brevitas/ONNX → HLS → bitstream
+- **Applications visées** : estimation non invasive du glucose par signaux proche infrarouge, et classification d'arythmies sur ECG
+
+*Recherche en cours : les objectifs ci-dessus proviennent de ma proposition de thèse et ne sont pas encore des résultats.*
 
 ---
 
