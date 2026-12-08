@@ -6,6 +6,8 @@
 
 **Embedded Firmware Engineering Enthusiast · Embedded & FPGA · IoT · AI (ML / DL / Transformers)**
 
+[🇬🇧 English](#english) | [🇫🇷 Français](#francais)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/houssem-eddine-lahmer-681864203/)
 [![ENIT Mail](https://img.shields.io/badge/ENIT_Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:houssemeddine.lahmar@etudiant-enit.utm.tn)
 [![Outlook](https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:Houssemeddine.lahmer@outlook.com)
@@ -17,157 +19,134 @@
 
 ---
 
+<a id="english"></a>
+
+# 🇬🇧 English
+
 ## 👋 About Me
 
-Electrical Engineer graduated from **ENIT** (**École Nationale d'Ingénieurs de Tunis**, National Engineering School of Tunis), specialized in **SMART** (**Advanced Reconfigurable Real-Time Microelectronic Systems**), and holder of an **MSc. in Signals, Systems and Data (SSD)** from ENIT.
+- 🎓 **Electrical Engineer** (ENIT), specialized in **SMART** (Advanced Reconfigurable Real-Time Microelectronic Systems)
+- 🔬 **Research Master's Degree in Signals, Systems and Data (SSD)**, ENIT
+- 🧑‍🎓 **PhD Student in Electrical Engineering** · Embedded Systems and Artificial Intelligence
+  - **Laboratory:** LARA – Laboratoire de Recherche en Automatique, National Engineering School of Tunis (ENIT), University of Tunis El Manar
+  - **Research topic:** Energy-Efficient FPGA Accelerators for Quantized Transformers in Edge Medical Devices
 
-My recent **Final Year Project (PFE)** at **Actia Engineering Services** focused on **Permanent Magnet Synchronous Motor (PMSM) fault diagnosis**, particularly **Inter-Turn Short Circuit (ITSC) detection**, through vibration and current signal fusion combined with **machine learning** techniques. The same topic is also my **M2 SSD research master's thesis**.
+My recent **Final Year Project** at **Actia Engineering Services**, also my **M2 SSD research thesis**, focused on **PMSM fault diagnosis (ITSC detection)** using current/vibration signal fusion and machine learning, with embedded deployment on the **STM32MP157-DK2**.
 
-My background spans **firmware development**, **embedded and real-time systems**, **IoT architectures**, **signal processing**, **edge AI** (ML, Deep Learning, Transformers, quantization), and **robotics**, with a strong interest in designing **robust, intelligent, and industry-oriented solutions**.
+> *"In embedded systems, timing is everything."*
 
-```c
-struct Houssem {
-    char *role   = "MSc. SSD | Embedded Firmware Engineering Enthusiast | Embedded & FPGA | IoT | ML/DL";
-    char *motto  = "In embedded systems, timing is everything.";
-    char *code[] = {"C", "C++", "Python", "Rust", "VHDL", "Assembly", "MATLAB"};
-    char *hw[]   = {"FPGA (Artix-7, Zynq)", "STM32", "STM32MP157-DK2", "ESP32", "Jetson Nano", "BeagleBone", "Raspberry Pi"};
-    char *rtos[] = {"FreeRTOS", "Linux PREEMPT-RT", "Embedded Linux"};
-    char *ai[]   = {"PyTorch", "TensorFlow/Lite", "Transformers", "Quantization (Brevitas)", "TinyML", "OpenCV", "YOLO", "Scikit-learn"};
-    char *fpga[] = {"Vivado", "Vitis HLS", "hls4ml", "FINN", "ONNX"};
-    char *focus[]= {"Embedded Systems", "FPGA Acceleration", "Edge AI", "IoT", "Real-Time Control", "Robotics", "Biomedical Signals"};
-};
-```
+## 🛠️ Technical Skills
 
----
+**🤖 Artificial Intelligence**
+
+`Machine Learning` `Deep Learning` `CNN` `RNN` `LSTM` `Transformers` `Attention Mechanisms` `BERT / LLM architectures` `Vision Transformers` `Transfer Learning` `Knowledge Distillation` `Quantization (PTQ / QAT)` `Pruning & Optimization` `Edge AI` `Python` `PyTorch` `TensorFlow` `ONNX` `Brevitas`
+
+**⚙️ Embedded Systems & Hardware Design**
+
+`FPGA` `RTL Design` `VHDL / Verilog` `High-Level Synthesis (HLS)` `SoC` `Hardware-Software Co-Design` `Hardware Acceleration` `Embedded C/C++` `Embedded Linux` `RTOS (FreeRTOS / Zephyr)` `Device Drivers` `AXI / DMA / Protocols` `STM32` `ARM` `ESP32` `Xilinx Zynq` `Vivado` `Vitis HLS`
+
+**📈 Signal & Data Processing**
+
+`DSP` `FIR / IIR Filters` `FFT & Wavelet Transform` `Time-Frequency Analysis` `Time-Series Analysis` `Data Acquisition & Preprocessing` `Feature Extraction` `Sensor Fusion` `Anomaly Detection` `Statistical Analysis` `Python` `MATLAB / Simulink` `NumPy` `SciPy` `Pandas` `Scikit-learn`
+
+**🔋 System Optimization**
+
+`Real-Time Computing` `Low-Power Design` `Edge Computing` `PPA Optimization` `Performance Benchmarking` `Memory & Resource Optimization` `Energy-Efficient Computing`
 
 ## 💼 Experience
 
-| Period | Role | Company |
+| Period | Role | Organization |
 |---|---|---|
-| Feb–Aug 2026 | **Final Year Project: Predictive Maintenance / PMSM Fault Diagnosis** | Actia Engineering Services |
-| Jun–Jul 2025 | **Research Intern: Robotics & Vision** | LARA Lab, ENIT |
-| Jan 2025 – Present | **Instructor** (C/C++, Python, Embedded, RTOS, LaTeX, Git) | Z Training |
-| Sep 2024 – Present | **IoT Intern: Acoustic Predictive Maintenance** | DbSense |
-| Jul–Aug 2024 | **IoT Intern: Azure IoT Lab Deployment** | C4I Tunisie |
-| Feb–Apr 2024 | **Firmware Intern: FreeRTOS Error Handler** | Wattnow |
-| Jul 2023 | **Industrial Intern: Maintenance (CMMS)** | SAFRAN Tunisie |
-
-### 🔬 Final Year Project: Actia Engineering Services *(Feb 2026 – Aug 2026)*
-> ML-based predictive maintenance applied to PMSM operating signals, also the topic of my **M2 SSD research master's thesis**
-
-- **ITSC fault detection** in three-phase PMSM motors through current + vibration fusion
-- Use of the **KAIST industrial dataset** and an experimental test bench (NI cDAQ, 100 kHz current / 25.6 kHz vibration)
-- Statistical feature extraction, **AdaBoost (SAMME)** baseline, exploration of graph deep learning **(ST-MGCN)**
-- Comparison of **12 ML algorithms** (logistic regression, SVM, KNN, CART, Random Forest, Extra Trees, AdaBoost, XGBoost, LightGBM, CatBoost, MLP) with **macro F1 > 98.7%** per motor
-- **Residual 1D-CNN** (Keras/TensorFlow) on raw three-phase currents (2500 × 3 windows) for **Fault Ratio** estimation, followed by *Nearest-Class* classification SC0–SC7
-- **Direct embedded implementation on the STM32MP157-DK2 board**:
-  `Python / Keras (CNN1D)` → `ONNX export` → `INT8 quantization or FP32 retention` → `ONNX Runtime` → `C/C++ application on embedded Linux`
-  INT8 variant: model size reduced by about 90% compared to the Keras model.
-- **Final on-board system**: current sensor connected to the board → C/C++ **signal processing** code (acquisition, windowing, Z-score normalization) → **CNN1D model** inference → diagnostic output (ITSC fault severity) → **tests on the test bench**
-- Deployment on **STM32MP157-DK2** (Cortex-A7, embedded Linux) for condition-based maintenance
-
-### 🤖 Research Intern: LARA Lab, ENIT *(Jun–Jul 2025)*
-- Trajectory tracking system for mobile drones: **ROS2, Gazebo, PX4 Autopilot**
-- ROS nodes in Python & C++ for autonomous navigation
-- **YOLO** object detection deployed on **Jetson Nano**, with SITL & HITL testing
-
-### 🎓 Instructor: Z Training *(Jan 2025 – Present)*
-- C/C++, Python (NumPy/Matplotlib/SciPy), Embedded Development (ESP32/STM32), RTOS, LaTeX, Git/GitHub
-- Professional development coaching: LinkedIn optimization, CV writing
-
-### 📡 IoT Intern: DbSense *(Sep 2024 – Present)*
-- Predictive maintenance solution based on **acoustic data analysis** with ML anomaly detection
-
-### ☁️ IoT Intern: C4I Tunisie *(Jul–Aug 2024)*
-- IoT lab environment deployed on **Azure IoT Hub** with real-time data simulations, plus hands-on training delivered to students and professionals
-
-### ⚙️ Firmware Intern: Wattnow *(Feb–Apr 2024)*
-- Real-time error management module: **circular buffer + FreeRTOS** on STM32 (UART/SPI), refactoring of finite state machines (FSM)
-
-### 🏭 Industrial Intern: SAFRAN Tunisie *(Jul 2023)*
-- Technical support for corrective and preventive industrial maintenance, work order management via the **DimoMaint CMMS**
-
----
+| Feb–Aug 2026 | Final Year Project: PMSM Fault Diagnosis / Predictive Maintenance | Actia Engineering Services |
+| Jun–Jul 2025 | Research Intern: Robotics & Vision | LARA Lab, ENIT |
+| Jan 2025 – Present | Instructor (C/C++, Python, Embedded, RTOS, LaTeX, Git) | Z Training |
+| Sep 2024 – Present | IoT Intern: Acoustic Predictive Maintenance | DbSense |
+| Jul–Aug 2024 | IoT Intern: Azure IoT Lab Deployment | C4I Tunisie |
+| Feb–Apr 2024 | Firmware Intern: FreeRTOS Error Handler | Wattnow |
+| Jul 2023 | Industrial Intern: Maintenance (CMMS) | SAFRAN Tunisie |
 
 ## 🎓 Education
 
 | Degree | Institution | Years |
 |---|---|---|
-| Engineering Degree in Electrical Engineering, **SMART** specialization (Advanced Reconfigurable Real-Time Microelectronic Systems) + **M2 SSD Master's** (Signals, Systems and Data), research thesis: PMSM ITSC fault diagnosis, same topic as the PFE | **ENIT**: National Engineering School of Tunis | 2022 – 2026 |
-| MP Preparatory Classes (Math-Physics) | **IPEIN**: Nabeul | 2020 – 2022 |
+| Engineering Degree in Electrical Engineering (SMART) + Research Master's in Signals, Systems and Data (SSD) | ENIT, National Engineering School of Tunis | 2022 – 2026 |
+| MP Preparatory Classes (Math-Physics) | IPEIN, Nabeul | 2020 – 2022 |
 | Mathematics Baccalaureate | Lycée Nahj El Menzah, Béni Khalled | 2020 |
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![VHDL](https://img.shields.io/badge/VHDL-543978?style=for-the-badge&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-e16737?style=for-the-badge&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
-![Assembly](https://img.shields.io/badge/Assembly-525252?style=for-the-badge&logoColor=white)
-
-### Embedded & Hardware
-![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-![STM32MP157](https://img.shields.io/badge/STM32MP157--DK2-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberry-pi&logoColor=white)
-![Jetson Nano](https://img.shields.io/badge/Jetson%20Nano-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
-![BeagleBone](https://img.shields.io/badge/BeagleBone-black?style=for-the-badge&logoColor=white)
-
-### FPGA & Co-design
-![FPGA](https://img.shields.io/badge/FPGA-D13212?style=for-the-badge&logoColor=white)
-![Zynq](https://img.shields.io/badge/Zynq_SoC-ED1C24?style=for-the-badge&logoColor=white)
-![Vivado](https://img.shields.io/badge/Vivado-0F9D58?style=for-the-badge&logoColor=white)
-![Vitis HLS](https://img.shields.io/badge/Vitis_HLS-5C2D91?style=for-the-badge&logoColor=white)
-![hls4ml](https://img.shields.io/badge/hls4ml-2C3E50?style=for-the-badge&logoColor=white)
-![FINN](https://img.shields.io/badge/FINN-1F6FEB?style=for-the-badge&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
-
-### OS & RTOS
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-003366?style=for-the-badge&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![PREEMPT-RT](https://img.shields.io/badge/PREEMPT--RT-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Embedded Linux](https://img.shields.io/badge/Embedded%20Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### AI · ML · DL · Transformers · DSP
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
-![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white)
-![Brevitas](https://img.shields.io/badge/Brevitas-Quantization-6E40C9?style=for-the-badge&logoColor=white)
-![Transformers](https://img.shields.io/badge/Transformers-Attention-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-### Robotics & Cloud
-![ROS2](https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white)
-![Gazebo](https://img.shields.io/badge/Gazebo-EF5C2D?style=for-the-badge&logoColor=white)
-![Azure IoT](https://img.shields.io/badge/Azure_IoT-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![MQTT](https://img.shields.io/badge/MQTT-3C5280?style=for-the-badge&logo=eclipsemosquitto&logoColor=white)
-
----
 
 ## 💻 Projects
 
-### 🔬 Research & Academic (2025–2026)
-
 | Project | Technologies | Description |
 |---|---|---|
-| **PMSM Fault Diagnosis (PFE + M2 SSD Thesis)** | Python, Keras, ONNX, ONNX Runtime, C/C++, Embedded Linux, STM32MP157-DK2, MATLAB, NI cDAQ | ITSC detection (ML + CNN1D), FP32/INT8 ONNX export, C/C++ inference under Linux on STM32MP157-DK2, pipeline from current sensor → signal processing → model → diagnosis, validated on a test bench |
-| **BEV Modelling & Simulation** | MATLAB/Simulink, PMSM, FOC | Full electric powertrain: FOC, regenerative braking, BMS |
-| **Drone Trajectory Tracking** | ROS2, Gazebo, PX4, YOLO, Jetson Nano | Autonomous drone with embedded object detection, validated in SITL & HITL |
+| **PMSM Fault Diagnosis** (PFE + M2 SSD Thesis) | Python, Keras, ONNX Runtime, C/C++, Embedded Linux, STM32MP157-DK2 | ITSC detection (ML + CNN1D), FP32/INT8 export, on-board inference validated on a test bench |
+| **BEV Modelling & Simulation** | MATLAB/Simulink, PMSM, FOC | Electric powertrain: FOC, regenerative braking, BMS |
+| **Drone Trajectory Tracking** | ROS2, Gazebo, PX4, YOLO, Jetson Nano | Autonomous drone with embedded detection, validated in SITL & HITL |
+| **Quadcopter Drone Control** | STM32F407, ESP32, FreeRTOS, BLDC, IMU | Flight controller with wireless ESP32 gamepad |
 
-### ⚙️ Real-Time & Embedded (2025)
+[⬆️ Back to top](#top)
 
-| Project | Technologies | Description |
+---
+
+<a id="francais"></a>
+
+# 🇫🇷 Français
+
+## 👋 À propos
+
+- 🎓 **Ingénieur en Génie Électrique** (ENIT), spécialité **SMART** (Systèmes Microélectroniques Reconfigurables Avancés Temps Réel)
+- 🔬 **Mastère de recherche en Signaux, Systèmes et Données (SSD)**, ENIT
+- 🧑‍🎓 **Doctorant en Génie Électrique** · Systèmes embarqués et intelligence artificielle
+  - **Laboratoire :** LARA – Laboratoire de Recherche en Automatique, École Nationale d'Ingénieurs de Tunis (ENIT), Université de Tunis El Manar
+  - **Sujet de recherche :** Accélérateurs FPGA économes en énergie pour Transformers quantifiés dans les dispositifs médicaux embarqués
+
+Mon récent **Projet de Fin d'Études** chez **Actia Engineering Services**, également mon **mémoire de mastère de recherche SSD**, portait sur le **diagnostic des défauts de moteurs PMSM (détection ITSC)** par fusion de signaux courant/vibration et apprentissage automatique, avec déploiement embarqué sur **STM32MP157-DK2**.
+
+> *« En systèmes embarqués, le timing est primordial. »*
+
+## 🛠️ Compétences techniques
+
+**🤖 Intelligence artificielle**
+
+`Machine Learning` `Deep Learning` `CNN` `RNN` `LSTM` `Transformers` `Mécanismes d'attention` `BERT / architectures LLM` `Vision Transformers` `Transfer Learning` `Distillation de connaissances` `Quantification (PTQ / QAT)` `Élagage & optimisation` `Edge AI` `Python` `PyTorch` `TensorFlow` `ONNX` `Brevitas`
+
+**⚙️ Systèmes embarqués & conception matérielle**
+
+`FPGA` `Conception RTL` `VHDL / Verilog` `Synthèse de haut niveau (HLS)` `SoC` `Co-conception matériel-logiciel` `Accélération matérielle` `C/C++ embarqué` `Linux embarqué` `RTOS (FreeRTOS / Zephyr)` `Drivers de périphériques` `AXI / DMA / Protocoles` `STM32` `ARM` `ESP32` `Xilinx Zynq` `Vivado` `Vitis HLS`
+
+**📈 Traitement du signal et des données**
+
+`DSP` `Filtres FIR / IIR` `FFT & Ondelettes` `Analyse temps-fréquence` `Séries temporelles` `Acquisition & prétraitement des données` `Extraction de caractéristiques` `Fusion de capteurs` `Détection d'anomalies` `Analyse statistique` `Python` `MATLAB / Simulink` `NumPy` `SciPy` `Pandas` `Scikit-learn`
+
+**🔋 Optimisation système**
+
+`Calcul temps réel` `Conception basse consommation` `Edge Computing` `Optimisation PPA` `Benchmarking de performances` `Optimisation mémoire & ressources` `Calcul économe en énergie`
+
+## 💼 Expérience
+
+| Période | Rôle | Organisation |
 |---|---|---|
-| **Quadcopter Drone Control** | STM32F407, ESP32, FreeRTOS, BLDC, IMU | Full flight controller with wireless ESP32 gamepad |
+| Fév–Août 2026 | PFE : Diagnostic de défauts PMSM / Maintenance prédictive | Actia Engineering Services |
+| Juin–Juil 2025 | Stagiaire de recherche : Robotique & Vision | Laboratoire LARA, ENIT |
+| Janv 2025 – Présent | Formateur (C/C++, Python, Embarqué, RTOS, LaTeX, Git) | Z Training |
+| Sept 2024 – Présent | Stagiaire IoT : Maintenance prédictive acoustique | DbSense |
+| Juil–Août 2024 | Stagiaire IoT : Déploiement d'un lab Azure IoT | C4I Tunisie |
+| Fév–Avr 2024 | Stagiaire Firmware : Gestionnaire d'erreurs FreeRTOS | Wattnow |
+| Juil 2023 | Stagiaire industriel : Maintenance (GMAO) | SAFRAN Tunisie |
+
+## 🎓 Formation
+
+| Diplôme | Établissement | Années |
+|---|---|---|
+| Diplôme d'ingénieur en Génie Électrique (SMART) + Mastère de recherche Signaux, Systèmes et Données (SSD) | ENIT, École Nationale d'Ingénieurs de Tunis | 2022 – 2026 |
+| Classes préparatoires MP (Maths-Physique) | IPEIN, Nabeul | 2020 – 2022 |
+| Baccalauréat Mathématiques | Lycée Nahj El Menzah, Béni Khalled | 2020 |
+
+## 💻 Projets
+
+| Projet | Technologies | Description |
+|---|---|---|
+| **Diagnostic de défauts PMSM** (PFE + mémoire M2 SSD) | Python, Keras, ONNX Runtime, C/C++, Linux embarqué, STM32MP157-DK2 | Détection ITSC (ML + CNN1D), export FP32/INT8, inférence embarquée validée sur banc d'essai |
+| **Modélisation & simulation d'un VE** | MATLAB/Simulink, PMSM, FOC | Chaîne de traction : FOC, freinage régénératif, BMS |
+| **Suivi de trajectoire de drone** | ROS2, Gazebo, PX4, YOLO, Jetson Nano | Drone autonome avec détection embarquée, validé en SITL & HITL |
+| **Contrôle de drone quadricoptère** | STM32F407, ESP32, FreeRTOS, BLDC, IMU | Contrôleur de vol avec manette sans fil ESP32 |
+
+[⬆️ Retour en haut](#top)
