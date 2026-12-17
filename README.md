@@ -25,6 +25,10 @@
 
 # 🇬🇧 English
 
+**[About](#about-en) · [Experience](#experience-en) · [Education](#education-en) · [PhD Research](#research-en) · [Skills](#skills-en) · [Projects](#projects-en) · [Contact](#contact-en)**
+
+<a id="about-en"></a>
+
 ## 👋 About Me
 
 Electrical Engineer graduated from **ENIT** (**École Nationale d'Ingénieurs de Tunis**, National Engineering School of Tunis), specialized in **SMART** (**Advanced Reconfigurable Real-Time Microelectronic Systems**), and holder of an **MSc. in Signals, Systems and Data (SSD)** from ENIT.
@@ -33,7 +37,7 @@ My recent **Final Year Project (PFE)** at **Actia Engineering Services** focused
 
 My background spans **firmware development**, **embedded and real-time systems**, **IoT architectures**, **signal processing**, **edge AI** (ML, Deep Learning, Transformers, quantization), and **robotics**, with a strong interest in designing **robust, intelligent, and industry-oriented solutions**.
 
-I am currently pursuing a **PhD in Electrical Engineering (Embedded Systems and Artificial Intelligence)** at **LARA – Laboratoire de Recherche en Automatique**, **ENIT, University of Tunis El Manar**, on **energy-efficient FPGA accelerators for quantized Transformers in edge medical devices**.
+I am currently pursuing a **PhD in Electrical Engineering (Embedded Systems and Artificial Intelligence)** at the **Laboratory of Research in Automatic Control (LARA)**, **ENIT, University of Tunis El Manar**, on **energy-efficient FPGA accelerators for quantized Transformers in edge medical devices**.
 
 ```c
 struct Houssem {
@@ -51,17 +55,33 @@ struct Houssem {
 
 ---
 
+<a id="experience-en"></a>
+
 ## 💼 Experience
 
-| Period | Role | Company |
-|---|---|---|
-| Feb–Aug 2026 | **Final Year Project: Predictive Maintenance / PMSM Fault Diagnosis** | Actia Engineering Services |
-| Jun–Jul 2025 | **Research Intern: Robotics & Vision** | LARA Lab, ENIT |
-| Jan 2025 – Present | **Instructor** (C/C++, Python, Embedded, RTOS, LaTeX, Git) | Z Training |
-| Sep 2024 – Present | **IoT Intern: Acoustic Predictive Maintenance** | DbSense |
-| Jul–Aug 2024 | **IoT Intern: Azure IoT Lab Deployment** | C4I Tunisie |
-| Feb–Apr 2024 | **Firmware Intern: FreeRTOS Error Handler** | Wattnow |
-| Jul 2023 | **Industrial Intern: Maintenance (CMMS)** | SAFRAN Tunisie |
+| Period | Role | Organization | Type |
+|---|---|---|---|
+| 2026 – 2029 | **PhD Research: Energy-Efficient FPGA Accelerators for Quantized Transformers in Edge Medical Devices** | LARA, ENIT | Doctoral research (academic) |
+| Feb–Aug 2026 | **Final Year Project: Predictive Maintenance / PMSM Fault Diagnosis** | Actia Engineering Services | Final-year engineering internship (PFE) |
+| Jun–Jul 2025 | **Research Intern: Robotics & Vision** | LARA Lab, ENIT | Research internship |
+| Jan 2025 – Present | **Instructor** (C/C++, Python, Embedded, RTOS, LaTeX, Git) | Z Training | Teaching activity |
+| Sep 2024 – Present | **IoT Intern: Acoustic Predictive Maintenance** | DbSense | Internship |
+| Jul–Aug 2024 | **IoT Intern: Azure IoT Lab Deployment** | C4I Tunisie | Internship |
+| Feb–Apr 2024 | **Firmware Intern: FreeRTOS Error Handler** | Wattnow | Internship |
+| Jul 2023 | **Industrial Intern: Maintenance (CMMS)** | SAFRAN Tunisie | Internship |
+
+*Sorted by start date, most recent first. Overlapping activities keep their actual dates. None of these entries is permanent employment.*
+
+### 🎓 PhD Research Project: LARA, ENIT *(2026 – 2029)*
+> **Energy-Efficient FPGA Accelerators for Quantized Transformers in Edge Medical Devices**: a model–hardware co-design project, from the PyTorch model to a measured FPGA prototype
+
+- **Goal**: run quantized Transformers on low-power FPGAs (Artix-7, Zynq) for wearable medical signals (near-infrared, ECG, PPG), with inference at the edge instead of the cloud
+- **Phase 1, Foundations**: literature review (attention accelerators, integer-only quantization, linear attention, head pruning, hls4ml and FINN flows), floating-point reference models (SST-Transformer for near-infrared signals, ECG Transformer), cost profiling
+- **Phase 2, Hardware-aware quantization**: quantization-aware training with Brevitas, mixed INT8/INT4 precision, integer softmax, GELU and LayerNorm, knowledge distillation with a hardware-cost term in the loss
+- **Phase 3, FPGA architecture**: streaming HLS kernels (systolic matrix multiplication, tiled attention), analytical latency/energy/resource model, design-space exploration on Artix-7 and Zynq UltraScale+
+- **Phase 4, Prototype**: Zynq integration (AXI, driver), SIL/PIL/HIL validation, power measurements against an embedded GPU and an STM32H7
+- **Phase 5, Application validation**: non-invasive glucose estimation (MARD, Clarke error grid) and ECG arrhythmia classification, open release of the flow with bit-exact test vectors
+- *Ongoing research: the phases above are the planned work from my thesis proposal, not completed results.*
 
 ### 🔬 Final Year Project: Actia Engineering Services *(Feb 2026 – Aug 2026)*
 > ML-based predictive maintenance applied to PMSM operating signals, also the topic of my **M2 SSD research master's thesis**
@@ -100,35 +120,65 @@ struct Houssem {
 
 ---
 
+<a id="education-en"></a>
+
 ## 🎓 Education
 
 | Degree | Institution | Years |
 |---|---|---|
-| Engineering Degree in Electrical Engineering, **SMART** specialization (Advanced Reconfigurable Real-Time Microelectronic Systems) + **M2 SSD Master's** (Signals, Systems and Data), research thesis: PMSM ITSC fault diagnosis, same topic as the PFE | **ENIT**: National Engineering School of Tunis | 2022 – 2026 |
-| **PhD in Electrical Engineering** – Embedded Systems and Artificial Intelligence (LARA – Laboratoire de Recherche en Automatique) | **ENIT**, University of Tunis El Manar | 2026 – Present |
+| **PhD in Electrical Engineering** – Embedded Systems and Artificial Intelligence (Laboratory of Research in Automatic Control – LARA) | **ENIT**, University of Tunis El Manar | 2026 – 2029 |
+| Engineering Degree in Electrical Engineering, **SMART** specialization (Advanced Reconfigurable Real-Time Microelectronic Systems) | **ENIT**: National Engineering School of Tunis | 2022 – 2026 |
+| **Research Master's Degree (M2) in Signals, Systems and Data (SSD)**, research thesis: PMSM ITSC fault diagnosis, same topic as the PFE | **ENIT**: National Engineering School of Tunis | 2022 – 2026 |
 | MP Preparatory Classes (Math-Physics) | **IPEIN**: Nabeul | 2020 – 2022 |
 | Mathematics Baccalaureate | Lycée Nahj El Menzah, Béni Khalled | 2020 |
 
 ---
 
+<a id="research-en"></a>
+
 ## 🔬 Doctoral Research
 
 > **Energy-Efficient FPGA Accelerators for Quantized Transformers in Edge Medical Devices**
-> LARA – Laboratoire de Recherche en Automatique · ENIT, University of Tunis El Manar · 2026 – Present
+> Laboratory of Research in Automatic Control (LARA) · ENIT, University of Tunis El Manar · 2026 – 2029
+> Supervision: Prof. Hajer Bouzaouache (thesis director) · Dr. Yassine Manai (co-supervisor)
 
-Wearable medical devices (near-infrared sensors, ECG, PPG) continuously produce multichannel signals whose reliable interpretation calls for increasingly expressive AI models. Transformers handle these signals well, but their memory, compute and energy costs push inference to the cloud, at the expense of latency, privacy and network dependency. My doctoral work takes a **model–hardware co-design** approach to run quantized Transformers directly on low-power FPGAs (Artix-7, Zynq).
+**Context.** Wearable medical devices (near-infrared sensors, ECG, PPG) continuously produce multichannel signals whose reliable interpretation calls for increasingly expressive AI models. Transformers handle these signals well, but their memory, compute and energy costs push inference to the cloud, at the expense of latency, privacy and network dependency. This work takes a **model–hardware co-design** approach to run quantized Transformers directly on low-power FPGAs (Artix-7, Zynq).
 
-- **Hardware-aware quantization**: mixed INT8/INT4, with integer softmax, GELU and LayerNorm
-- **Streaming attention architecture** on FPGA: tiled, linear or sparse attention, attention-head pruning
-- **Analytical performance model** (latency, energy, LUT/DSP/BRAM) to drive design-space exploration
-- **Open, bit-exact verifiable flow**: PyTorch → Brevitas/ONNX → HLS → bitstream
-- **Target applications**: non-invasive glucose estimation from near-infrared signals, and ECG arrhythmia classification
+**Research axes**
 
-*Ongoing research: the goals above come from my thesis proposal and are not yet results.*
+- **Quantization and integer-only inference**: hardware-aware, mixed INT8/INT4, with integer softmax, GELU and LayerNorm
+- **FPGA and AI acceleration**: streaming attention architecture (tiled, linear or sparse attention, head pruning), systolic matrix multiplication, double buffering
+- **Hardware–software co-design**: PyTorch → Brevitas/ONNX → HLS → bitstream flow, AXI integration on Zynq, SIL/PIL/HIL validation, bit-exact verification
+- **Energy and latency optimization**: analytical performance model (latency, energy, LUT/DSP/BRAM) driving multi-objective design-space exploration
+- **Embedded medical AI applications**: non-invasive glucose estimation from near-infrared signals (SST-Transformer) and ECG arrhythmia classification
+
+**Research targets (from the PhD proposal)**
+
+| Metric | Target |
+|---|---|
+| Quantization accuracy loss | < 1 % versus the floating-point model |
+| Latency | < 10 ms per signal window |
+| Power | < 500 mW |
+| Energy efficiency | ≥ 5× (inferences per joule) versus an embedded GPU reference |
+| Latency versus microcontroller | ≥ 10× lower than an ARM Cortex-M7 |
+| Analytical model error | < 10 % versus measurements |
+| Deliverable | Open, bit-exact verifiable PyTorch-to-bitstream flow |
+
+*These are research targets defined in the PhD proposal, not experimentally validated results.*
 
 ---
 
+<a id="skills-en"></a>
+
 ## 🛠️ Tech Stack
+
+### Technical Profile
+
+| Level | Domains |
+|---|---|
+| **Practical experience** (internships, final-year project, projects) | Embedded C/C++ and firmware (STM32, ESP32) · FreeRTOS and real-time systems · Embedded Linux (STM32MP157-DK2, BeagleBone Black) · Edge AI: CNN1D, ONNX Runtime, INT8 post-training quantization on embedded Linux · IoT (Azure IoT Hub, acoustic predictive maintenance) · Signal processing and sensor fusion · Industrial predictive maintenance · ROS2, PX4 and YOLO (research internship) |
+| **Academic projects** | FPGA design and VHDL (SMART specialization) · Linux kernel module for real-time motor control (BeagleBone Black) · Control systems and PID · MATLAB/Simulink electric powertrain modelling (FOC, BMS) |
+| **Research focus and learning (PhD, in progress)** | Transformer architectures and attention accelerators · Quantization-aware training (Brevitas) and integer-only inference · HLS and FPGA flows (Vitis HLS, hls4ml, FINN) · Hardware–software co-design, AXI, analytical performance modelling · Energy-efficient medical Edge AI |
 
 ### Languages
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
@@ -196,21 +246,62 @@ Wearable medical devices (near-infrared sensors, ECG, PPG) continuously produce 
 
 ---
 
+<a id="projects-en"></a>
+
 ## 💻 Projects
 
-### 🔬 Research & Academic (2025–2026)
+*Reverse chronological order, using only dates documented in this profile or in the project repositories.*
 
-| Project | Technologies | Description |
+### Dated Projects
+
+| Project | Period | Type | Technologies | Description |
+|---|---|---|---|---|
+| **[RTOS Sensor Monitoring System](https://github.com/HoussemLahmar/rtos-sensor-monitoring-system)**<br>![Stars](https://img.shields.io/github/stars/HoussemLahmar/rtos-sensor-monitoring-system?style=social) ![Forks](https://img.shields.io/github/forks/HoussemLahmar/rtos-sensor-monitoring-system?style=social) | Nov 2026 | Personal project, host-based simulation | C11, C++17, FreeRTOS (POSIX port), CMake, Unity, GoogleTest, Python, GitHub Actions | Hardware-free firmware for a condition-monitoring node: 5 periodic tasks, HAL boundary, C++17 virtual hardware with fault injection, CRC16-protected UART protocol, automated unit, integration and stress tests. Not validated on an MCU. |
+| **PMSM Fault Diagnosis (PFE + M2 SSD Thesis)** | Feb – Aug 2026 | Research project (final-year project and master's thesis) | Python, Keras, ONNX, ONNX Runtime, C/C++, Embedded Linux, STM32MP157-DK2, MATLAB, NI cDAQ | ITSC detection (ML + CNN1D), FP32/INT8 ONNX export, C/C++ inference under Linux on STM32MP157-DK2, pipeline from current sensor → signal processing → model → diagnosis, validated on a test bench |
+| **Drone Trajectory Tracking** | Jun – Jul 2025 | Research internship project (LARA) | ROS2, Gazebo, PX4, YOLO, Jetson Nano | Autonomous drone with embedded object detection, validated in SITL & HITL |
+| **BEV Modelling & Simulation** | 2025 – 2026 | Academic project, simulation | MATLAB/Simulink, PMSM, FOC | Full electric powertrain: FOC, regenerative braking, BMS |
+| **Quadcopter Drone Control** | 2025 | Academic / personal project | STM32F407, ESP32, FreeRTOS, BLDC, IMU | Full flight controller with wireless ESP32 gamepad |
+
+### Projects with Undocumented Dates
+
+Grouped by technical category, without implying any chronological ranking. Star and fork badges are live.
+
+| Project | Type | Technologies | Description |
+|---|---|---|---|
+| **[BeagleBone Black Real-Time Motor Control](https://github.com/HoussemLahmar/BeagleBone-Black-Real-Time-DC-Motor-Speed-Control)**<br>![Stars](https://img.shields.io/github/stars/HoussemLahmar/BeagleBone-Black-Real-Time-DC-Motor-Speed-Control?style=social) ![Forks](https://img.shields.io/github/forks/HoussemLahmar/BeagleBone-Black-Real-Time-DC-Motor-Speed-Control?style=social) | Practical project (hardware) | C, Linux kernel module, Real-Time Linux, BeagleBone Black, PWM, ADC, encoder | Closed-loop DC motor speed control on embedded RT Linux: custom kernel module integrating ADC feedback, encoder measurement, PWM generation and a PID controller. |
+| **[Adaptive Real-Time Scheduler](https://github.com/HoussemLahmar/Adaptive-Real-Time-Scheduler)**<br>![Stars](https://img.shields.io/github/stars/HoussemLahmar/Adaptive-Real-Time-Scheduler?style=social) ![Forks](https://img.shields.io/github/forks/HoussemLahmar/Adaptive-Real-Time-Scheduler?style=social) | Academic reimplementation of a published paper (IEOM 2022), host-side simulation | C, GCC | 3-tier priority queues with round-robin, adaptive time quanta, circular linked lists, CLI and waiting/turnaround metrics. The paper's sleep (energy) feature is not implemented yet. |
+| **[STM32 Data Logger](https://github.com/HoussemLahmar/STM32_data_logger)**<br>![Stars](https://img.shields.io/github/stars/HoussemLahmar/STM32_data_logger?style=social) ![Forks](https://img.shields.io/github/forks/HoussemLahmar/STM32_data_logger?style=social) | Practical project (hardware) | C, STM32 (ADC, UART), Python, pyserial, CSV | STM32 firmware acquiring analog sensor data and streaming it over UART to a Python script that logs it to CSV and plots it live. |
+| **[Embedded ML Library](https://github.com/HoussemLahmar/Embedded-ML-Library)**<br>![Stars](https://img.shields.io/github/stars/HoussemLahmar/Embedded-ML-Library?style=social) ![Forks](https://img.shields.io/github/forks/HoussemLahmar/Embedded-ML-Library?style=social) | Library under development | C/C++, fixed-point arithmetic, ESP32, STM32, PlatformIO, CMake | On-device training and inference for linear regression, logistic regression and linear SVM, with fixed-point arithmetic and no heap allocation, plus sensor/actuator I/O utilities and an ESP32 IMU example. |
+| **[PID Controller Simulator](https://github.com/HoussemLahmar/PID-Controller-Simulator)**<br>![Stars](https://img.shields.io/github/stars/HoussemLahmar/PID-Controller-Simulator?style=social) ![Forks](https://img.shields.io/github/forks/HoussemLahmar/PID-Controller-Simulator?style=social) | Simulation tool | Python, Matplotlib | Modular PID simulator with DC motor and inverted pendulum plant models, disturbance injection, response plots and JSON export. |
+
+### Other Projects (repository links to be added)
+
+| Project | Domain | Technologies |
 |---|---|---|
-| **PMSM Fault Diagnosis (PFE + M2 SSD Thesis)** | Python, Keras, ONNX, ONNX Runtime, C/C++, Embedded Linux, STM32MP157-DK2, MATLAB, NI cDAQ | ITSC detection (ML + CNN1D), FP32/INT8 ONNX export, C/C++ inference under Linux on STM32MP157-DK2, pipeline from current sensor → signal processing → model → diagnosis, validated on a test bench |
-| **BEV Modelling & Simulation** | MATLAB/Simulink, PMSM, FOC | Full electric powertrain: FOC, regenerative braking, BMS |
-| **Drone Trajectory Tracking** | ROS2, Gazebo, PX4, YOLO, Jetson Nano | Autonomous drone with embedded object detection, validated in SITL & HITL |
+| **RISC-V Processor** | Digital hardware architecture | VHDL, FPGA |
+| **Connected Myoelectric Glove** | Biomedical embedded AI | EMG, C, ESP32, ML |
+| **Digital Thermometer in Rust** | Firmware | Rust, AVR |
+| **RT Signal Processing Framework** | Digital signal processing | Python, NumPy, SciPy |
+| **NASA NEO Hazard Prediction** | Machine learning | Python, scikit-learn |
+| **Custom Memory Allocator** | Systems programming | C, pthread |
 
-### ⚙️ Real-Time & Embedded (2025)
+*Source repositories for this last group are not linked yet, so no description beyond domain and technologies is given.*
 
-| Project | Technologies | Description |
-|---|---|---|
-| **Quadcopter Drone Control** | STM32F407, ESP32, FreeRTOS, BLDC, IMU | Full flight controller with wireless ESP32 gamepad |
+<a id="contact-en"></a>
+
+## 📫 Contact
+
+| | |
+|---|---|
+| LinkedIn | [houssem-eddine-lahmer](https://www.linkedin.com/in/houssem-eddine-lahmer-681864203/) |
+| ENIT e-mail | houssemeddine.lahmar@etudiant-enit.utm.tn |
+| Outlook | Houssemeddine.lahmer@outlook.com |
+| Gmail | houssemeddinelahmer4@gmail.com |
+| GitHub | [HoussemLahmar](https://github.com/HoussemLahmar) |
+
+![GitHub followers](https://img.shields.io/github/followers/HoussemLahmar?style=social) ![Profile Views](https://komarev.com/ghpvc/?username=HoussemLahmar&color=blueviolet&label=Profile+Views&style=flat)
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=HoussemLahmar&show_icons=true&hide_border=true) ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HoussemLahmar&layout=compact&hide_border=true)
 
 <div align="right">
 
@@ -224,6 +315,10 @@ Wearable medical devices (near-infrared sensors, ECG, PPG) continuously produce 
 
 # 🇫🇷 Français
 
+**[À propos](#about-fr) · [Expérience](#experience-fr) · [Formation](#education-fr) · [Recherche doctorale](#research-fr) · [Compétences](#skills-fr) · [Projets](#projects-fr) · [Contact](#contact-fr)**
+
+<a id="about-fr"></a>
+
 ## 👋 À propos
 
 Ingénieur en génie électrique diplômé de l'**ENIT** (**École Nationale d'Ingénieurs de Tunis**), spécialisé en **SMART** (**Systèmes Microélectroniques Avancés Reconfigurables et Temps Réel**), et titulaire d'un **Mastère en Signaux, Systèmes et Données (SSD)** de l'ENIT.
@@ -232,7 +327,7 @@ Mon récent **Projet de Fin d'Études (PFE)** chez **Actia Engineering Services*
 
 Mon parcours couvre le **développement de firmware**, les **systèmes embarqués et temps réel**, les **architectures IoT**, le **traitement du signal**, l'**IA embarquée (edge AI)** (ML, Deep Learning, Transformers, quantification) et la **robotique**, avec un fort intérêt pour la conception de **solutions robustes, intelligentes et orientées industrie**.
 
-Je prépare actuellement un **doctorat en Génie Électrique (Systèmes embarqués et intelligence artificielle)** au sein du **LARA – Laboratoire de Recherche en Automatique**, **ENIT, Université de Tunis El Manar**, sur les **accélérateurs FPGA économes en énergie pour Transformers quantifiés dans les dispositifs médicaux embarqués**.
+Je prépare actuellement un **doctorat en Génie Électrique (Systèmes embarqués et intelligence artificielle)** au sein du **Laboratoire de Recherche en Automatique (LARA)**, **ENIT, Université de Tunis El Manar**, sur les **accélérateurs FPGA économes en énergie pour Transformers quantifiés dans les dispositifs médicaux embarqués**.
 
 ```c
 struct Houssem {
@@ -250,17 +345,33 @@ struct Houssem {
 
 ---
 
+<a id="experience-fr"></a>
+
 ## 💼 Expérience
 
-| Période | Poste | Entreprise |
-|---|---|---|
-| Fév–Août 2026 | **PFE : Maintenance prédictive / Diagnostic des défauts PMSM** | Actia Engineering Services |
-| Juin–Juil 2025 | **Stagiaire de recherche : Robotique & Vision** | Laboratoire LARA, ENIT |
-| Janv 2025 – Présent | **Formateur** (C/C++, Python, Embarqué, RTOS, LaTeX, Git) | Z Training |
-| Sept 2024 – Présent | **Stagiaire IoT : Maintenance prédictive acoustique** | DbSense |
-| Juil–Août 2024 | **Stagiaire IoT : Déploiement d'un laboratoire Azure IoT** | C4I Tunisie |
-| Fév–Avr 2024 | **Stagiaire Firmware : Gestionnaire d'erreurs FreeRTOS** | Wattnow |
-| Juil 2023 | **Stagiaire industriel : Maintenance (GMAO)** | SAFRAN Tunisie |
+| Période | Poste | Organisation | Type |
+|---|---|---|---|
+| 2026 – 2029 | **Recherche doctorale : Accélérateurs FPGA économes en énergie pour Transformers quantifiés dans les dispositifs médicaux embarqués** | LARA, ENIT | Recherche doctorale (académique) |
+| Fév–Août 2026 | **PFE : Maintenance prédictive / Diagnostic des défauts PMSM** | Actia Engineering Services | Stage d'ingénieur de fin d'études (PFE) |
+| Juin–Juil 2025 | **Stagiaire de recherche : Robotique & Vision** | Laboratoire LARA, ENIT | Stage de recherche |
+| Janv 2025 – Présent | **Formateur** (C/C++, Python, Embarqué, RTOS, LaTeX, Git) | Z Training | Activité d'enseignement |
+| Sept 2024 – Présent | **Stagiaire IoT : Maintenance prédictive acoustique** | DbSense | Stage |
+| Juil–Août 2024 | **Stagiaire IoT : Déploiement d'un laboratoire Azure IoT** | C4I Tunisie | Stage |
+| Fév–Avr 2024 | **Stagiaire Firmware : Gestionnaire d'erreurs FreeRTOS** | Wattnow | Stage |
+| Juil 2023 | **Stagiaire industriel : Maintenance (GMAO)** | SAFRAN Tunisie | Stage |
+
+*Classées par date de début, de la plus récente à la plus ancienne. Les activités qui se chevauchent conservent leurs dates réelles. Aucune de ces entrées n'est un emploi permanent.*
+
+### 🎓 Projet de recherche doctorale : LARA, ENIT *(2026 – 2029)*
+> **Accélérateurs FPGA économes en énergie pour Transformers quantifiés dans les dispositifs médicaux embarqués** : un projet de co-conception modèle–matériel, du modèle PyTorch jusqu'à un prototype FPGA mesuré
+
+- **Objectif** : exécuter des Transformers quantifiés sur des FPGA basse consommation (Artix-7, Zynq) pour des signaux médicaux portables (proche infrarouge, ECG, PPG), avec une inférence en périphérie plutôt que dans le cloud
+- **Phase 1, Fondations** : revue de littérature (accélérateurs d'attention, quantification entière, attention linéaire, élagage des têtes, flots hls4ml et FINN), modèles de référence en virgule flottante (SST-Transformer pour les signaux proche infrarouge, Transformer ECG), profilage des coûts
+- **Phase 2, Quantification consciente du matériel** : apprentissage avec quantification simulée (Brevitas), précision mixte INT8/INT4, softmax, GELU et LayerNorm entiers, distillation de connaissances avec un terme de coût matériel dans la fonction de perte
+- **Phase 3, Architecture FPGA** : noyaux HLS en flux (multiplication matricielle systolique, attention par tuiles), modèle analytique de latence/énergie/ressources, exploration de l'espace de conception sur Artix-7 et Zynq UltraScale+
+- **Phase 4, Prototype** : intégration sur Zynq (AXI, pilote), validation SIL/PIL/HIL, mesures de puissance face à un GPU embarqué et un STM32H7
+- **Phase 5, Validation applicative** : estimation non invasive du glucose (MARD, grille d'erreur de Clarke) et classification d'arythmies sur ECG, diffusion en code ouvert du flot avec ses vecteurs de test bit-exacts
+- *Recherche en cours : les phases ci-dessus correspondent au travail planifié dans ma proposition de thèse, pas à des résultats obtenus.*
 
 ### 🔬 PFE : Actia Engineering Services *(Fév 2026 – Août 2026)*
 > Maintenance prédictive par ML appliquée aux signaux de fonctionnement des PMSM, également sujet de mon **mémoire de Mastère de recherche M2 SSD**
@@ -299,35 +410,65 @@ struct Houssem {
 
 ---
 
+<a id="education-fr"></a>
+
 ## 🎓 Formation
 
 | Diplôme | Établissement | Années |
 |---|---|---|
-| Diplôme d'ingénieur en Génie Électrique, spécialité **SMART** (Systèmes Microélectroniques Avancés Reconfigurables et Temps Réel) + **Mastère M2 SSD** (Signaux, Systèmes et Données), mémoire de recherche : diagnostic des défauts ITSC des PMSM, même sujet que le PFE | **ENIT** : École Nationale d'Ingénieurs de Tunis | 2022 – 2026 |
-| **Doctorat en Génie Électrique** – Systèmes embarqués et intelligence artificielle (LARA – Laboratoire de Recherche en Automatique) | **ENIT**, Université de Tunis El Manar | 2026 – Présent |
+| **Doctorat en Génie Électrique** – Systèmes embarqués et intelligence artificielle (Laboratoire de Recherche en Automatique – LARA) | **ENIT**, Université de Tunis El Manar | 2026 – 2029 |
+| Diplôme d'ingénieur en Génie Électrique, spécialité **SMART** (Systèmes Microélectroniques Avancés Reconfigurables et Temps Réel) | **ENIT** : École Nationale d'Ingénieurs de Tunis | 2022 – 2026 |
+| **Mastère de recherche (M2) en Signaux, Systèmes et Données (SSD)**, mémoire de recherche : diagnostic des défauts ITSC des PMSM, même sujet que le PFE | **ENIT** : École Nationale d'Ingénieurs de Tunis | 2022 – 2026 |
 | Classes préparatoires MP (Mathématiques-Physique) | **IPEIN** : Nabeul | 2020 – 2022 |
 | Baccalauréat Mathématiques | Lycée Nahj El Menzah, Béni Khalled | 2020 |
 
 ---
 
+<a id="research-fr"></a>
+
 ## 🔬 Recherche doctorale
 
 > **Accélérateurs FPGA économes en énergie pour Transformers quantifiés dans les dispositifs médicaux embarqués**
-> LARA – Laboratoire de Recherche en Automatique · ENIT, Université de Tunis El Manar · 2026 – Présent
+> Laboratoire de Recherche en Automatique (LARA) · ENIT, Université de Tunis El Manar · 2026 – 2029
+> Encadrement : Pr. Hajer Bouzaouache (directrice de thèse) · Dr. Yassine Manai (co-encadrant)
 
-Les dispositifs médicaux portables (capteurs proche infrarouge, ECG, PPG) produisent en continu des signaux multicanaux dont l'interprétation fiable exige des modèles d'IA de plus en plus expressifs. Les Transformers les traitent bien, mais leur coût en mémoire, en calcul et en énergie renvoie l'inférence vers le cloud, au prix de la latence, de la confidentialité et de la dépendance au réseau. Mes travaux de thèse adoptent une approche de **co-conception modèle–matériel** pour exécuter des Transformers quantifiés directement sur des FPGA basse consommation (Artix-7, Zynq).
+**Contexte.** Les dispositifs médicaux portables (capteurs proche infrarouge, ECG, PPG) produisent en continu des signaux multicanaux dont l'interprétation fiable exige des modèles d'IA de plus en plus expressifs. Les Transformers les traitent bien, mais leur coût en mémoire, en calcul et en énergie renvoie l'inférence vers le cloud, au prix de la latence, de la confidentialité et de la dépendance au réseau. Ces travaux adoptent une approche de **co-conception modèle–matériel** pour exécuter des Transformers quantifiés directement sur des FPGA basse consommation (Artix-7, Zynq).
 
-- **Quantification consciente du matériel** : précision mixte INT8/INT4, avec softmax, GELU et LayerNorm entiers
-- **Architecture d'attention en flux** sur FPGA : attention par tuiles, linéaire ou creuse, élagage des têtes d'attention
-- **Modèle analytique de performances** (latence, énergie, LUT/DSP/BRAM) pour guider l'exploration de l'espace de conception
-- **Flot ouvert et vérifiable bit à bit** : PyTorch → Brevitas/ONNX → HLS → bitstream
-- **Applications visées** : estimation non invasive du glucose par signaux proche infrarouge, et classification d'arythmies sur ECG
+**Axes de recherche**
 
-*Recherche en cours : les objectifs ci-dessus proviennent de ma proposition de thèse et ne sont pas encore des résultats.*
+- **Quantification et inférence entière** : consciente du matériel, en précision mixte INT8/INT4, avec softmax, GELU et LayerNorm entiers
+- **FPGA et accélération de l'IA** : architecture d'attention en flux (attention par tuiles, linéaire ou creuse, élagage des têtes), multiplication matricielle systolique, double tampon mémoire
+- **Co-conception matériel-logiciel** : flot PyTorch → Brevitas/ONNX → HLS → bitstream, intégration AXI sur Zynq, validation SIL/PIL/HIL, vérification bit à bit
+- **Optimisation de l'énergie et de la latence** : modèle analytique de performances (latence, énergie, LUT/DSP/BRAM) pour une exploration multi-objectif de l'espace de conception
+- **Applications d'IA médicale embarquée** : estimation non invasive du glucose à partir de signaux proche infrarouge (SST-Transformer) et classification d'arythmies sur ECG
+
+**Cibles de recherche (proposition de thèse)**
+
+| Métrique | Cible |
+|---|---|
+| Perte de précision due à la quantification | < 1 % par rapport au modèle en virgule flottante |
+| Latence | < 10 ms par fenêtre de signal |
+| Puissance | < 500 mW |
+| Efficacité énergétique | ≥ 5× (inférences par joule) par rapport à un GPU embarqué de référence |
+| Latence face à un microcontrôleur | ≥ 10× plus faible qu'un ARM Cortex-M7 |
+| Erreur du modèle analytique | < 10 % par rapport aux mesures |
+| Livrable | Flot ouvert PyTorch-bitstream, vérifiable bit à bit |
+
+*Ce sont des cibles de recherche définies dans la proposition de thèse, et non des résultats validés expérimentalement.*
 
 ---
 
+<a id="skills-fr"></a>
+
 ## 🛠️ Compétences techniques
+
+### Profil technique
+
+| Niveau | Domaines |
+|---|---|
+| **Expérience pratique** (stages, projet de fin d'études, projets) | C/C++ embarqué et firmware (STM32, ESP32) · FreeRTOS et systèmes temps réel · Linux embarqué (STM32MP157-DK2, BeagleBone Black) · IA embarquée : CNN1D, ONNX Runtime, quantification INT8 post-entraînement sous Linux embarqué · IoT (Azure IoT Hub, maintenance prédictive acoustique) · Traitement du signal et fusion de capteurs · Maintenance prédictive industrielle · ROS2, PX4 et YOLO (stage de recherche) |
+| **Projets académiques** | Conception FPGA et VHDL (spécialité SMART) · Module noyau Linux pour la commande de moteur en temps réel (BeagleBone Black) · Systèmes de commande et PID · Modélisation MATLAB/Simulink d'une chaîne de traction électrique (FOC, BMS) |
+| **Axes de recherche et apprentissage (doctorat, en cours)** | Architectures Transformer et accélérateurs d'attention · Entraînement conscient de la quantification (Brevitas) et inférence entière · Flots HLS et FPGA (Vitis HLS, hls4ml, FINN) · Co-conception matériel-logiciel, AXI, modélisation analytique de performances · IA médicale embarquée économe en énergie |
 
 ### Langages
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
@@ -395,21 +536,62 @@ Les dispositifs médicaux portables (capteurs proche infrarouge, ECG, PPG) produ
 
 ---
 
+<a id="projects-fr"></a>
+
 ## 💻 Projets
 
-### 🔬 Recherche & Académique (2025–2026)
+*Ordre chronologique inverse, en utilisant uniquement les dates documentées dans ce profil ou dans les dépôts des projets.*
 
-| Projet | Technologies | Description |
+### Projets datés
+
+| Projet | Période | Type | Technologies | Description |
+|---|---|---|---|---|
+| **[RTOS Sensor Monitoring System](https://github.com/HoussemLahmar/rtos-sensor-monitoring-system)**<br>![Stars](https://img.shields.io/github/stars/HoussemLahmar/rtos-sensor-monitoring-system?style=social) ![Forks](https://img.shields.io/github/forks/HoussemLahmar/rtos-sensor-monitoring-system?style=social) | Nov 2026 | Projet personnel, simulation sur hôte | C11, C++17, FreeRTOS (POSIX port), CMake, Unity, GoogleTest, Python, GitHub Actions | Firmware sans matériel pour un nœud de surveillance conditionnelle : 5 tâches périodiques, couche HAL, matériel virtuel C++17 avec injection de défauts, protocole UART protégé par CRC16, tests unitaires, d'intégration et de stress automatisés. Non validé sur MCU. |
+| **Diagnostic des défauts PMSM (PFE + mémoire M2 SSD)** | Fév – Août 2026 | Projet de recherche (PFE et mémoire de mastère) | Python, Keras, ONNX, ONNX Runtime, C/C++, Linux embarqué, STM32MP157-DK2, MATLAB, NI cDAQ | Détection ITSC (ML + CNN1D), export ONNX FP32/INT8, inférence C/C++ sous Linux sur STM32MP157-DK2, chaîne capteur de courant → traitement du signal → modèle → diagnostic, validée sur banc d'essai |
+| **Suivi de trajectoire de drone** | Juin – Juil 2025 | Projet de stage de recherche (LARA) | ROS2, Gazebo, PX4, YOLO, Jetson Nano | Drone autonome avec détection d'objets embarquée, validé en SITL et HITL |
+| **Modélisation & simulation d'un VE à batterie (BEV)** | 2025 – 2026 | Projet académique, simulation | MATLAB/Simulink, PMSM, FOC | Chaîne de traction électrique complète : FOC, freinage régénératif, BMS |
+| **Contrôle de drone quadricoptère** | 2025 | Projet académique / personnel | STM32F407, ESP32, FreeRTOS, BLDC, IMU | Contrôleur de vol complet avec manette sans fil ESP32 |
+
+### Projets aux dates non documentées
+
+Regroupés par catégorie technique, sans impliquer de classement chronologique. Les badges d'étoiles et de forks sont dynamiques.
+
+| Projet | Type | Technologies | Description |
+|---|---|---|---|
+| **[BeagleBone Black Real-Time Motor Control](https://github.com/HoussemLahmar/BeagleBone-Black-Real-Time-DC-Motor-Speed-Control)**<br>![Stars](https://img.shields.io/github/stars/HoussemLahmar/BeagleBone-Black-Real-Time-DC-Motor-Speed-Control?style=social) ![Forks](https://img.shields.io/github/forks/HoussemLahmar/BeagleBone-Black-Real-Time-DC-Motor-Speed-Control?style=social) | Projet pratique (matériel) | C, module noyau Linux, Linux temps réel, BeagleBone Black, PWM, ADC, encodeur | Régulation de vitesse en boucle fermée d'un moteur DC sous Linux temps réel embarqué : module noyau personnalisé intégrant le retour ADC, la mesure de l'encodeur, la génération PWM et un correcteur PID. |
+| **[Adaptive Real-Time Scheduler](https://github.com/HoussemLahmar/Adaptive-Real-Time-Scheduler)**<br>![Stars](https://img.shields.io/github/stars/HoussemLahmar/Adaptive-Real-Time-Scheduler?style=social) ![Forks](https://img.shields.io/github/forks/HoussemLahmar/Adaptive-Real-Time-Scheduler?style=social) | Réimplémentation académique d'un article publié (IEOM 2022), simulation sur hôte | C, GCC | Files de priorité à 3 niveaux avec round-robin, quanta de temps adaptatifs, listes circulaires chaînées, CLI et métriques d'attente/rotation. La fonction de mise en veille (énergie) décrite dans l'article n'est pas encore implémentée. |
+| **[STM32 Data Logger](https://github.com/HoussemLahmar/STM32_data_logger)**<br>![Stars](https://img.shields.io/github/stars/HoussemLahmar/STM32_data_logger?style=social) ![Forks](https://img.shields.io/github/forks/HoussemLahmar/STM32_data_logger?style=social) | Projet pratique (matériel) | C, STM32 (ADC, UART), Python, pyserial, CSV | Firmware STM32 acquérant des données de capteurs analogiques et les transmettant par UART à un script Python qui les enregistre en CSV et les trace en direct. |
+| **[Embedded ML Library](https://github.com/HoussemLahmar/Embedded-ML-Library)**<br>![Stars](https://img.shields.io/github/stars/HoussemLahmar/Embedded-ML-Library?style=social) ![Forks](https://img.shields.io/github/forks/HoussemLahmar/Embedded-ML-Library?style=social) | Bibliothèque en développement | C/C++, arithmétique en virgule fixe, ESP32, STM32, PlatformIO, CMake | Entraînement et inférence embarqués pour la régression linéaire, la régression logistique et le SVM linéaire, en virgule fixe et sans allocation dynamique, avec des utilitaires d'E/S capteurs/actionneurs et un exemple IMU sur ESP32. |
+| **[PID Controller Simulator](https://github.com/HoussemLahmar/PID-Controller-Simulator)**<br>![Stars](https://img.shields.io/github/stars/HoussemLahmar/PID-Controller-Simulator?style=social) ![Forks](https://img.shields.io/github/forks/HoussemLahmar/PID-Controller-Simulator?style=social) | Outil de simulation | Python, Matplotlib | Simulateur PID modulaire avec modèles de procédé (moteur DC, pendule inversé), injection de perturbations, tracés de réponse et export JSON. |
+
+### Autres projets (liens vers les dépôts à ajouter)
+
+| Projet | Domaine | Technologies |
 |---|---|---|
-| **Diagnostic des défauts PMSM (PFE + mémoire M2 SSD)** | Python, Keras, ONNX, ONNX Runtime, C/C++, Linux embarqué, STM32MP157-DK2, MATLAB, NI cDAQ | Détection ITSC (ML + CNN1D), export ONNX FP32/INT8, inférence C/C++ sous Linux sur STM32MP157-DK2, chaîne capteur de courant → traitement du signal → modèle → diagnostic, validée sur banc d'essai |
-| **Modélisation & simulation d'un VE à batterie (BEV)** | MATLAB/Simulink, PMSM, FOC | Chaîne de traction électrique complète : FOC, freinage régénératif, BMS |
-| **Suivi de trajectoire de drone** | ROS2, Gazebo, PX4, YOLO, Jetson Nano | Drone autonome avec détection d'objets embarquée, validé en SITL et HITL |
+| **Processeur RISC-V** | Architecture matérielle numérique | VHDL, FPGA |
+| **Gant myoélectrique connecté** | IA biomédicale embarquée | EMG, C, ESP32, ML |
+| **Thermomètre numérique en Rust** | Firmware | Rust, AVR |
+| **Framework de traitement du signal temps réel** | Traitement numérique du signal | Python, NumPy, SciPy |
+| **Prédiction du risque des astéroïdes proches de la Terre (NASA NEO)** | Apprentissage automatique | Python, scikit-learn |
+| **Allocateur mémoire personnalisé** | Programmation système | C, pthread |
 
-### ⚙️ Temps réel & Embarqué (2025)
+*Les dépôts sources de ce dernier groupe ne sont pas encore liés ; seuls le domaine et les technologies sont donc indiqués.*
 
-| Projet | Technologies | Description |
-|---|---|---|
-| **Contrôle de drone quadricoptère** | STM32F407, ESP32, FreeRTOS, BLDC, IMU | Contrôleur de vol complet avec manette sans fil ESP32 |
+<a id="contact-fr"></a>
+
+## 📫 Contact
+
+| | |
+|---|---|
+| LinkedIn | [houssem-eddine-lahmer](https://www.linkedin.com/in/houssem-eddine-lahmer-681864203/) |
+| E-mail ENIT | houssemeddine.lahmar@etudiant-enit.utm.tn |
+| Outlook | Houssemeddine.lahmer@outlook.com |
+| Gmail | houssemeddinelahmer4@gmail.com |
+| GitHub | [HoussemLahmar](https://github.com/HoussemLahmar) |
+
+![Abonnés GitHub](https://img.shields.io/github/followers/HoussemLahmar?style=social) ![Vues du profil](https://komarev.com/ghpvc/?username=HoussemLahmar&color=blueviolet&label=Vues+du+profil&style=flat)
+
+![Statistiques GitHub](https://github-readme-stats.vercel.app/api?username=HoussemLahmar&show_icons=true&hide_border=true) ![Langages principaux](https://github-readme-stats.vercel.app/api/top-langs/?username=HoussemLahmar&layout=compact&hide_border=true)
 
 <div align="right">
 
