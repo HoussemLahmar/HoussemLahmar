@@ -8,12 +8,15 @@
 
 **PhD Student in Electrical Engineering – Embedded Systems and Artificial Intelligence**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-houssemlahmar.github.io-0A7E8C?style=for-the-badge&logo=githubpages&logoColor=white)](https://houssemlahmar.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/houssem-eddine-lahmer-681864203/)
 [![ENIT Mail](https://img.shields.io/badge/ENIT_Mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:houssemeddine.lahmar@etudiant-enit.utm.tn)
 [![Outlook](https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:Houssemeddine.lahmer@outlook.com)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:houssemeddinelahmer4@gmail.com)
-[![GitHub](https://img.shields.io/badge/Portfolio-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HoussemLahmar)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/HoussemLahmar)
 ![Profile Views](https://komarev.com/ghpvc/?username=HoussemLahmar&color=blueviolet&label=Profile+Views&style=for-the-badge)
+
+**🌐 [houssemlahmar.github.io](https://houssemlahmar.github.io/)**
 
 **[🇬🇧 English](#english) | [🇫🇷 Français](#francais)**
 
@@ -38,6 +41,8 @@ My recent **Final Year Project (PFE)** at **Actia Engineering Services** focused
 My background spans **firmware development**, **embedded and real-time systems**, **IoT architectures**, **signal processing**, **edge AI** (ML, Deep Learning, Transformers, quantization), and **robotics**, with a strong interest in designing **robust, intelligent, and industry-oriented solutions**.
 
 I am currently pursuing a **PhD in Electrical Engineering (Embedded Systems and Artificial Intelligence)** at the **Laboratory of Research in Automatic Control (LARA)**, **ENIT, University of Tunis El Manar**, on **energy-efficient FPGA accelerators for quantized Transformers in edge medical devices**.
+
+🌐 **Personal website:** [houssemlahmar.github.io](https://houssemlahmar.github.io/)
 
 ```c
 struct Houssem {
@@ -250,7 +255,7 @@ struct Houssem {
 
 ## 💻 Projects
 
-*Reverse chronological order, using only dates documented in this profile or in the project repositories.*
+*Reverse chronological order, using only dates documented in this profile or in the project repositories. More projects and details on my [personal website](https://houssemlahmar.github.io/).*
 
 ### Dated Projects
 
@@ -293,6 +298,7 @@ Grouped by technical category, without implying any chronological ranking. Star 
 
 | | |
 |---|---|
+| 🌐 Website | [houssemlahmar.github.io](https://houssemlahmar.github.io/) |
 | LinkedIn | [houssem-eddine-lahmer](https://www.linkedin.com/in/houssem-eddine-lahmer-681864203/) |
 | ENIT e-mail | houssemeddine.lahmar@etudiant-enit.utm.tn |
 | Outlook | Houssemeddine.lahmer@outlook.com |
@@ -328,6 +334,8 @@ Mon récent **Projet de Fin d'Études (PFE)** chez **Actia Engineering Services*
 Mon parcours couvre le **développement de firmware**, les **systèmes embarqués et temps réel**, les **architectures IoT**, le **traitement du signal**, l'**IA embarquée (edge AI)** (ML, Deep Learning, Transformers, quantification) et la **robotique**, avec un fort intérêt pour la conception de **solutions robustes, intelligentes et orientées industrie**.
 
 Je prépare actuellement un **doctorat en Génie Électrique (Systèmes embarqués et intelligence artificielle)** au sein du **Laboratoire de Recherche en Automatique (LARA)**, **ENIT, Université de Tunis El Manar**, sur les **accélérateurs FPGA économes en énergie pour Transformers quantifiés dans les dispositifs médicaux embarqués**.
+
+🌐 **Site personnel :** [houssemlahmar.github.io](https://houssemlahmar.github.io/)
 
 ```c
 struct Houssem {
@@ -540,7 +548,7 @@ struct Houssem {
 
 ## 💻 Projets
 
-*Ordre chronologique inverse, en utilisant uniquement les dates documentées dans ce profil ou dans les dépôts des projets.*
+*Ordre chronologique inverse, en utilisant uniquement les dates documentées dans ce profil ou dans les dépôts des projets. Plus de projets et de détails sur mon [site personnel](https://houssemlahmar.github.io/).*
 
 ### Projets datés
 
@@ -583,6 +591,7 @@ Regroupés par catégorie technique, sans impliquer de classement chronologique.
 
 | | |
 |---|---|
+| 🌐 Site web | [houssemlahmar.github.io](https://houssemlahmar.github.io/) |
 | LinkedIn | [houssem-eddine-lahmer](https://www.linkedin.com/in/houssem-eddine-lahmer-681864203/) |
 | E-mail ENIT | houssemeddine.lahmar@etudiant-enit.utm.tn |
 | Outlook | Houssemeddine.lahmer@outlook.com |
